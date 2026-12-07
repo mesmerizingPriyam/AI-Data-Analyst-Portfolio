@@ -1,6 +1,6 @@
 # AI Data Analyst
 
-An AI-powered, interactive data analytics workspace built with **Python and Streamlit**. Upload a CSV or Excel dataset, explore its structure, clean data, create visualizations, ask questions in natural language, run statistical analysis, train predictive models, and generate business reports from one dashboard.
+An AI-powered, interactive data analytics workspace built with **Python and Streamlit**. Upload a CSV or Excel dataset, explore its structure, clean data, create visualizations, ask questions in natural language, run statistical analysis, train predictive models, and generate business reports from one Dashboard.
 
 > **Project status:** Portfolio project  
 > **Application:** Streamlit  
